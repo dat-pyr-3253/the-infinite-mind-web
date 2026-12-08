@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Infinite Mind</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="pg" cx="35%" cy="30%" r="80%">
+        <stop offset="0" class="g0" />
+        <stop offset="1" class="g1" />
+      </radialGradient>
+      <symbol id="i-planet" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="5" />
+        <path
+          d="M19.5 8.2c1.6 1.2 2.2 2.4 1.4 3.4-1.3 1.6-5.4 1.9-9.4.7M4.5 15.8c-1.6-1.2-2.2-2.4-1.4-3.4 1-1.2 3.4-1.7 6-1.5" />
+      </symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24">
+        <path d="M12 3c3.5 2 5 5.5 5 9l-2.2 3.2H9.2L7 12c0-3.5 1.5-7 5-9Z" />
+        <circle cx="12" cy="10" r="1.6" />
+        <path d="M9.2 15.2 7 18.5l2.6-.6M14.8 15.2l2.2 3.3-2.6-.6M12 17.5V21" />
+      </symbol>
+      <symbol id="i-satellite" viewBox="0 0 24 24">
+        <path d="M12 8.5 15.5 12 12 15.5 8.5 12Z" />
+        <path d="M6.5 6.5l2 2M15.5 15.5l2 2M3.5 8.5l5-5 1.5 1.5-5 5ZM14 19l5-5 1.5 1.5-5 5Z" />
+      </symbol>
+      <symbol id="i-comet" viewBox="0 0 24 24">
+        <circle cx="17" cy="7" r="3" />
+        <path d="M14.8 9.2 4 20M12 8 6 14M16 12l-6 6" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="M12 2.5c.6 5 2.4 7.4 9.5 9.5-7.1 2.1-8.9 4.5-9.5 9.5-.6-5-2.4-7.4-9.5-9.5 7.1-2.1 8.9-4.5 9.5-9.5Z" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+        <path d="M17 5v3M15.5 6.5h3" />
+      </symbol>
+      <symbol id="i-time" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" />
+        <path d="M12 7v5l3.2 2M19 2.5v3M17.5 4h3" />
+      </symbol>
+      <symbol id="i-map" viewBox="0 0 24 24">
+        <path d="M4 17l5-8 5 5 6-9" />
+        <circle cx="4" cy="17" r="1.6" />
+        <circle cx="9" cy="9" r="1.6" />
+        <circle cx="14" cy="14" r="1.6" />
+        <circle cx="20" cy="5" r="1.6" />
+      </symbol>
+      <symbol id="i-scope" viewBox="0 0 24 24">
+        <path d="M3 11.5 14 6l1.8 3.6L4.8 15Z" />
+        <path d="M15 9l5-2.3M10 13.5 7 21M10 13.5 13 21" />
+      </symbol>
+      <symbol id="i-galaxy" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="1.8" />
+        <path
+          d="M12 10.2C9 8.5 5 9.5 4 13c-.8 3 1.5 6.2 5.2 6.5 3.8.3 7.2-2 7.6-5.6M12 13.8c3 1.7 7 .7 8-2.8.8-3-1.5-6.2-5.2-6.5-3.8-.3-7.2 2-7.6 5.6" />
+      </symbol>
+      <symbol id="i-atom" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="1.5" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" />
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2.5 12S6.5 5.5 12 5.5 21.5 12 21.5 12 17.5 18.5 12 18.5 2.5 12 2.5 12Z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="i-ask" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.8.4-1.1 1-1.1 1.8M12 17h.01" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3.5" />
+        <path
+          d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" />
+      </symbol>
+      <symbol id="i-sync" viewBox="0 0 24 24">
+        <path d="M20 11a8 8 0 0 0-14.5-4.5L3 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4.5L21 15M20 20v-5h-5" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect x="5" y="11" width="14" height="9" rx="1" />
+        <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="18" cy="5" r="2.5" />
+        <circle cx="6" cy="12" r="2.5" />
+        <circle cx="18" cy="19" r="2.5" />
+        <path d="M8.2 10.8 15.8 6.2M8.2 13.2l7.6 4.6" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="cosmos" aria-hidden="true">
+    <svg class="cs-a" viewBox="-300 -300 600 600">
+      <g class="spin" style="animation-duration:180s">
+        <circle class="o dash" r="170" />
+        <circle class="dot" cx="170" cy="0" r="4" />
+      </g>
+      <g class="spin" style="animation-duration:260s;animation-direction:reverse">
+        <circle class="o dash" r="230" />
+        <rect class="dm" x="226" y="-4" width="8" height="8" />
+      </g>
+      <g class="spin" style="animation-duration:340s">
+        <circle class="o dash" r="290" />
+        <circle class="dot" cx="-290" cy="0" r="3" />
+      </g>
+      <g transform="rotate(-24)">
+        <path class="o rg" d="M-130 0A130 30 0 0 1 130 0" />
+      </g>
+      <circle class="pl" r="58" />
+      <circle class="tint" r="58" />
+      <path class="o" d="M-52 -16Q0 -30 52 -16" />
+      <path class="o" d="M-56 14Q0 30 56 14" />
+      <g transform="rotate(-24)">
+        <path class="o rg" d="M-130 0A130 30 0 0 0 130 0" />
+      </g>
+    </svg>
+    <svg class="cs-b" viewBox="-150 -150 300 300">
+      <g class="spin" style="animation-duration:200s">
+        <circle class="o dash" r="80" />
+        <circle class="dot" cx="80" cy="0" r="4" />
+      </g>
+      <g class="spin" style="animation-duration:300s;animation-direction:reverse">
+        <circle class="o dash" r="125" />
+        <circle class="dot" cx="-125" cy="0" r="3" />
+      </g>
+      <circle class="pl" r="34" />
+      <circle class="tint" r="34" />
+      <circle class="o" cx="-10" cy="-8" r="6" />
+      <circle class="o" cx="12" cy="10" r="4" />
+    </svg>
+    <svg class="cs-s">
+      <line class="cl" x1="78%" y1="66%" x2="85%" y2="74%" />
+      <line class="cl" x1="85%" y1="74%" x2="82%" y2="86%" />
+      <line class="cl" x1="85%" y1="74%" x2="93%" y2="80%" />
+      <rect class="dm" x="78%" y="66%" width="7" height="7" />
+      <rect class="dm" x="85%" y="74%" width="7" height="7" />
+      <rect class="dm" x="82%" y="86%" width="6" height="6" />
+      <rect class="dm" x="93%" y="80%" width="6" height="6" />
+      <rect class="dm tw" x="9%" y="22%" width="6" height="6" />
+      <rect class="dm tw" style="animation-delay:-3s" x="46%" y="9%" width="5" height="5" />
+      <rect class="dm tw" style="animation-delay:-1.5s" x="64%" y="48%" width="5" height="5" />
+      <rect class="dm tw" style="animation-delay:-4s" x="30%" y="92%" width="6" height="6" />
+      <circle class="st tw" cx="6%" cy="11%" r="1.6" />
+      <circle class="st tw" style="animation-delay:-2s" cx="19%" cy="8%" r="1.2" />
+      <circle class="st tw" style="animation-delay:-4s" cx="33%" cy="17%" r="1.8" />
+      <circle class="st tw" style="animation-delay:-1s" cx="52%" cy="26%" r="1.2" />
+      <circle class="st tw" style="animation-delay:-3s" cx="71%" cy="14%" r="1.6" />
+      <circle class="st tw" style="animation-delay:-5s" cx="4%" cy="46%" r="1.4" />
+      <circle class="st tw" cx="14%" cy="61%" r="1.8" />
+      <circle class="st tw" style="animation-delay:-2.5s" cx="41%" cy="57%" r="1.2" />
+      <circle class="st tw" style="animation-delay:-4.5s" cx="58%" cy="72%" r="1.6" />
+      <circle class="st tw" style="animation-delay:-1.2s" cx="26%" cy="78%" r="1.4" />
+      <circle class="st tw" style="animation-delay:-3.4s" cx="48%" cy="90%" r="1.8" />
+      <circle class="st tw" style="animation-delay:-5.5s" cx="70%" cy="94%" r="1.2" />
+      <circle class="st tw" cx="96%" cy="40%" r="1.6" />
+      <circle class="st tw" style="animation-delay:-2.2s" cx="88%" cy="58%" r="1.2" />
+      <circle class="st tw" style="animation-delay:-3.8s" cx="3%" cy="88%" r="1.6" />
+    </svg>
+  </div>
+  <div class="wash" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#home" aria-label="The Infinite Mind, về trang chủ">
+        <i class="logo-mark"><img src="/logo-singularity.png" alt="" width="32" height="32"></i>
+        <div><b>The Infinite Mind</b><span>Không gian tư duy</span></div>
+      </a>
+      <div class="hdr-right">
+        <span class="sync-pill busy" id="syncPill" title="Trạng thái kết nối dữ liệu">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="syncText">Đang tải từ Drive...</span>
+        </span>
+        <button class="hdr-btn" id="refreshBtn" type="button" title="Tải dữ liệu mới nhất từ Google Drive">
+          <svg class="ic" aria-hidden="true">
+            <use href="#i-sync" />
+          </svg>Làm mới
+        </button>
+        <button class="hdr-btn" id="adminBtn" type="button" style="display:none" title="Mở khóa quyền đăng và sửa bài">
+          <svg class="ic" aria-hidden="true">
+            <use href="#i-lock" />
+          </svg><span id="adminBtnText">Quản trị</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div id="loadErr" class="err-box" style="display:none" role="alert"></div>
+
+      <div data-v="home" class="on">
+        <div class="bar">
+          <span class="lab">Bài đăng</span>
+          <span class="sm">
+            <button class="btn" id="bak" type="button"><svg class="ic" aria-hidden="true">
+                <use href="#i-satellite" />
+              </svg>Nhập / xuất JSON</button>
+            <button class="post" id="newp" type="button"><svg class="ic" aria-hidden="true">
+                <use href="#i-rocket" />
+              </svg>Đăng bài</button>
+          </span>
+        </div>
+        <section class="filter" id="loc" aria-labelledby="fh">
+          <span class="lab">Bộ lọc</span>
+          <h2 id="fh">Lọc theo thể loại</h2>
+          <p class="fc" id="fc" aria-live="polite">Đang tải dữ liệu...</p>
+          <div class="fb" id="fb" role="group" aria-label="Lọc theo thể loại"></div>
+          <div class="srch"><input type="text" id="q" placeholder="Tìm theo tiêu đề, nội dung hoặc thẻ"
+              aria-label="Tìm bài đăng"></div>
+          <div class="tg" id="tgs"></div>
+        </section>
+        <div class="grid" id="feed">
+          <div class="empty" style="grid-column:1/-1">Đang kết nối kho dữ liệu...</div>
+        </div>
+        <p class="note" id="homeNote">Dữ liệu được đồng bộ tự động từ máy chủ khi mở trang.</p>
+      </div>
+
+      <div data-v="bai" class="ph" id="bai"></div>
+
+      <div data-v="bao-tang" class="ph">
+        <span class="lab"><svg class="ic" aria-hidden="true">
+            <use href="#i-scope" />
+          </svg>Bảo tàng giả thuyết</span>
+        <h2>Mỗi dòng là một thể loại</h2>
+        <p class="d">Kéo chuột sang ngang để xem thêm bài trong từng dòng.</p>
+        <div id="mus"></div>
+      </div>
+
+      <div data-v="thoi-gian" class="ph">
+        <span class="lab"><svg class="ic" aria-hidden="true">
+            <use href="#i-time" />
+          </svg>Thời gian</span>
+        <h2>Các phiên bản của một ý tưởng</h2>
+        <p class="d">Mỗi nút là một phiên bản, nối với nhau theo thứ tự hình thành. Chọn một nút để đọc lại phiên bản
+          đó.</p>
+        <label class="lab" for="tp" style="display:block;margin-bottom:4px">Chọn bài đăng</label>
+        <select id="tp"></select>
+        <div class="scr">
+          <div class="tl" id="tg"></div>
+        </div>
+        <div class="vtx" id="tx" aria-live="polite"></div>
+      </div>
+
+      <div data-v="nhat-ky" class="ph">
+        <span class="lab"><svg class="ic" aria-hidden="true">
+            <use href="#i-moon" />
+          </svg>Nhật ký suy luận</span>
+        <h2>Theo trình tự thời gian</h2>
+        <p class="d">Suy nghĩ được lưu theo thời gian: ý ban đầu, quá trình suy diễn, câu hỏi mới, kết luận tạm thời và
+          vấn đề còn mở.</p>
+        <button class="post" id="newj" type="button"><svg class="ic" aria-hidden="true">
+            <use href="#i-moon" />
+          </svg>Thêm ghi chép</button>
+        <div class="jl" id="jl"></div>
+      </div>
+
+      <div data-v="ban-do" class="ph">
+        <span class="lab"><svg class="ic" aria-hidden="true">
+            <use href="#i-map" />
+          </svg>Bản đồ tư duy</span>
+        <h2>Các liên kết giữa ý tưởng</h2>
+        <p class="d">Các nút hình thoi là chủ đề gốc. Mỗi hình tròn nhỏ là một bài đăng mọc ra từ chủ đề của nó, và
+          đường nét đứt nối các bài có liên kết với nhau.</p>
+        <div class="mapw"><svg class="map" viewBox="0 0 900 320" role="group" aria-label="Bản đồ tư duy">
+            <line class="hot" x1="90" y1="150" x2="270" y2="80" />
+            <line class="hot" x1="270" y1="80" x2="450" y2="190" />
+            <line class="hot" x1="450" y1="190" x2="640" y2="90" />
+            <line class="hot" x1="640" y1="90" x2="810" y2="170" />
+            <line x1="270" y1="80" x2="360" y2="250" />
+            <line x1="640" y1="90" x2="560" y2="260" />
+            <g id="br"></g>
+            <a class="base" href="#bao-tang" tabindex="0">
+              <rect x="83" y="143" width="14" height="14" /><text x="90" y="182">Không gian 4D</text>
+            </a>
+            <a class="base" href="#bao-tang" tabindex="0">
+              <rect x="263" y="73" width="14" height="14" /><text x="270" y="55">Thời gian</text>
+            </a>
+            <a class="base" href="#bao-tang" tabindex="0">
+              <rect x="443" y="183" width="14" height="14" /><text x="450" y="222">Hố đen</text>
+            </a>
+            <a class="base" href="#bao-tang" tabindex="0">
+              <rect x="633" y="83" width="14" height="14" /><text x="640" y="65">Cấu trúc vũ trụ</text>
+            </a>
+            <a class="base" href="#bao-tang" tabindex="0">
+              <rect x="803" y="163" width="14" height="14" /><text x="810" y="202">Sự tồn tại</text>
+            </a>
+            <a class="base" href="#home" tabindex="0">
+              <rect x="354" y="244" width="12" height="12" /><text x="360" y="278">Ý thức</text>
+            </a>
+            <a class="base" href="#home" tabindex="0">
+              <rect x="554" y="254" width="12" height="12" /><text x="560" y="288">Giới hạn tri thức</text>
+            </a>
+            <g id="tip" pointer-events="none"></g>
+          </svg></div>
+      </div>
+    </main>
+
+    <footer id="footNote">The Infinite Mind — Tự động đồng bộ dữ liệu trực tiếp qua máy chủ kết nối Google Drive.
+    </footer>
+  </div>
+
+  <dialog id="dlg" aria-labelledby="dh">
+    <form id="f">
+      <h2 id="dh">Đăng bài</h2>
+      <div class="fld"><label class="lab" for="pt">Thể loại</label><select id="pt"></select></div>
+      <div class="fld"><label class="lab" for="ph">Tiêu đề</label><input type="text" id="ph"></div>
+      <div class="fld"><label class="lab" for="pm">Mức độ tri thức</label><select id="pm">
+          <option value="cn">Suy luận cá nhân</option>
+          <option value="kh">Giả thuyết khoa học</option>
+          <option value="kc">Đã kiểm chứng</option>
+        </select></div>
+      <div class="fld"><label class="lab" for="pg">Thẻ chủ đề (cách nhau bằng dấu phẩy)</label><input type="text"
+          id="pg"></div>
+      <div class="fld"><label class="lab" for="pc">Ý tưởng cốt lõi</label><textarea id="pc"></textarea></div>
+      <div class="fld"><label class="lab" for="pb">Diễn giải</label><textarea id="pb"
+          style="min-height:130px"></textarea></div>
+      <div class="fld"><label class="lab" for="pk">Cơ sở hình thành suy luận</label><textarea id="pk"></textarea></div>
+      <div class="fld"><label class="lab" for="pf">Những điểm chưa hợp lý</label><textarea id="pf"></textarea></div>
+      <div class="fld"><span class="lab">Kết nối với bài đăng khác</span>
+        <div id="pl"></div>
+      </div>
+      <p class="fe" id="fe" role="alert"></p>
+      <div class="acts"><button type="button" class="btn" id="cx">Hủy</button><button type="submit" class="btn pr"
+          id="subP">Đăng bài lên Drive</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="dv" aria-labelledby="dvh">
+    <form id="fv">
+      <h2 id="dvh">Phiên bản mới</h2>
+      <div class="fld"><label class="lab" for="vb">Phát triển từ phiên bản</label><select id="vb"></select></div>
+      <div class="fld"><label class="lab" for="vl">Tên phiên bản</label><input type="text" id="vl"></div>
+      <div class="fld"><label class="lab" for="vx">Nội dung</label><textarea id="vx"
+          style="min-height:150px"></textarea></div>
+      <div class="fld"><label class="lab" for="vw">Lý do thay đổi</label><textarea id="vw"></textarea></div>
+      <label class="ck"><input type="checkbox" id="vm"> Đánh dấu là bước ngoặt quan trọng</label>
+      <p class="fe" id="ve" role="alert"></p>
+      <div class="acts"><button type="button" class="btn" id="vc">Hủy</button><button type="submit" class="btn pr"
+          id="subV">Lưu phiên bản</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="db" aria-labelledby="dbh">
+    <h2 id="dbh">Nhập / Xuất dữ liệu JSON</h2>
+    <p class="note" style="margin:0 0 10px">Trang web đã tự động lưu lên Google Drive. Bạn vẫn có thể sao chép bản JSON
+      hiện tại để lưu dự phòng, hoặc dán file JSON mới để ghi đè toàn bộ lên Drive.</p>
+    <textarea id="bk" style="min-height:220px;font-family:monospace;font-size:12px"
+      aria-label="Nội dung JSON"></textarea>
+    <p class="fe" id="bs" role="status" style="color:var(--blue)"></p>
+    <div class="acts">
+      <button class="btn" id="bcl" type="button">Đóng</button>
+      <button class="btn" id="bcp" type="button">Sao chép</button>
+      <button class="btn pr" id="brs" type="button">Ghi đè lên Drive</button>
+    </div>
+  </dialog>
+
+  <dialog id="dj" aria-labelledby="djh">
+    <form id="fj">
+      <h2 id="djh">Ghi chép mới</h2>
+      <div class="fld"><label class="lab" for="jd">Thời điểm hình thành</label><input type="date" id="jd"></div>
+      <div class="fld"><label class="lab" for="j1">Ý tưởng ban đầu</label><textarea id="j1"></textarea></div>
+      <div class="fld"><label class="lab" for="j2">Quá trình suy diễn</label><textarea id="j2"></textarea></div>
+      <div class="fld"><label class="lab" for="j3">Những câu hỏi mới xuất hiện</label><textarea id="j3"></textarea>
+      </div>
+      <div class="fld"><label class="lab" for="j4">Kết luận tạm thời</label><textarea id="j4"></textarea></div>
+      <div class="fld"><label class="lab" for="j5">Những vấn đề chưa giải quyết</label><textarea id="j5"></textarea>
+      </div>
+      <p class="fe" id="je" role="alert"></p>
+      <div class="acts"><button type="button" class="btn" id="jc">Hủy</button><button type="submit" class="btn pr"
+          id="subJ">Lưu ghi chép</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="da" aria-labelledby="dah">
+    <form id="fa">
+      <h2 id="dah">Đăng nhập quản trị</h2>
+      <p class="note" style="margin:0 0 12px">Mọi người đều có thể đọc trang web miễn phí. Nhập mật khẩu quản trị
+        (ADMIN_PASSWORD) để mở khóa quyền đăng bài, sửa phiên bản và ghi nhật ký lên Google Drive.</p>
+      <div class="fld"><label class="lab" for="apw">Mật khẩu quản trị</label><input type="password" id="apw"
+          autocomplete="current-password"></div>
+      <p class="fe" id="ae" role="alert"></p>
+      <div class="acts">
+        <button type="button" class="btn" id="acx">Hủy</button>
+        <button type="button" class="btn danger" id="alogout" style="display:none">Khóa lại</button>
+        <button type="submit" class="btn pr" id="subA">Mở khóa</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <nav class="tabs" aria-label="Điều hướng chính">
+    <a href="#bao-tang" data-s="bao-tang"><svg class="ic" aria-hidden="true">
+        <use href="#i-scope" />
+      </svg><span class="lab">Bảo tàng</span></a>
+    <a href="#thoi-gian" data-s="thoi-gian"><svg class="ic" aria-hidden="true">
+        <use href="#i-time" />
+      </svg><span class="lab">Thời gian</span></a>
+    <a href="#home" data-s="home" aria-current="true"><svg class="ic" aria-hidden="true">
+        <use href="#i-star" />
+      </svg><span class="lab">Trang chủ</span></a>
+    <a href="#nhat-ky" data-s="nhat-ky"><svg class="ic" aria-hidden="true">
+        <use href="#i-moon" />
+      </svg><span class="lab">Nhật ký</span></a>
+    <a href="#ban-do" data-s="ban-do"><svg class="ic" aria-hidden="true">
+        <use href="#i-map" />
+      </svg><span class="lab">Bản đồ</span></a>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+
+</html>
