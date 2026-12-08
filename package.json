@@ -1,0 +1,19 @@
+{
+  "name": "the-infinite-mind-web",
+  "version": "1.0.0",
+  "description": "The Infinite Mind - Web động kết nối trực tiếp tới Google Drive",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0"
+  }
+}
